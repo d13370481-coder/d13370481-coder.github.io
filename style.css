@@ -1,0 +1,93 @@
+:root {
+  --bg: #f1f5f9;
+  --dark: #172554;
+  --blue: #2563eb;
+  --text: #334155;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, "Noto Sans TC", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.8;
+}
+
+.hero {
+  background: linear-gradient(135deg, #172554, #2563eb);
+  color: white;
+  text-align: center;
+  padding: 85px 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin: 10px;
+}
+
+.tag {
+  letter-spacing: 4px;
+  font-size: 12px;
+}
+
+button {
+  background: white;
+  color: var(--dark);
+  border: none;
+  border-radius: 25px;
+  padding: 12px 25px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 20px;
+}
+
+main {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 20px #0000000c;
+}
+
+.card h2 {
+  color: var(--blue);
+}
+
+.interests {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.interests span {
+  background: #dbeafe;
+  color: #1e40af;
+  padding: 8px 18px;
+  border-radius: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #64748b;
+}
+
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .card {
+    padding: 22px;
+  }
+}
